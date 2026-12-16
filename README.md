@@ -4,20 +4,19 @@
 
 ## 설치
 
-릴리스의 **Assets**에서 아래 파일 중 하나를 선택하세요. 업데이트용 `.yml`과 `.blockmap` 파일은 따로 받을 필요가 없습니다.
+릴리스의 **Assets**에서 아래 파일 중 하나를 선택하세요. 업데이트용 `.yml`과 `.blockmap` 파일은 따로 다운로드할 필요가 없습니다.
 
-[2.0.0-alpha.1 다운로드](https://github.com/nyabi-gh/social-inbox-releases/releases/tag/v2.0.0-alpha.1) · [전체 릴리스](https://github.com/nyabi-gh/social-inbox-releases/releases)
+[2.0.1 정식 버전 다운로드](https://github.com/nyabi-gh/social-inbox-releases/releases/tag/v2.0.1) · [전체 릴리스](https://github.com/nyabi-gh/social-inbox-releases/releases)
 
-| 환경 | 받을 파일 | 다음 버전 설치 |
+| 환경 | 다운로드할 파일 | 다음 버전 설치 |
 | --- | --- | --- |
 | Windows x64 설치형 | `*-setup.exe` | 자동 다운로드 후 **지금 재시작** 선택 |
 | Windows x64 포터블 | `*-portable.exe` | 앱 종료 후 실행 파일 교체 |
 | macOS Apple Silicon | `*-arm64.dmg` | 디스크 이미지를 열어 앱을 응용 프로그램 폴더에 복사 |
 
-Intel Mac은 지원하지 않습니다. 첫 알파는 Windows 코드 서명과 macOS Developer ID 서명·공증이 없어 운영체제에서 경고를 표시하거나 실행을 제한할 수 있습니다.
+Intel Mac은 지원하지 않습니다. 2.0.1은 Windows 코드 서명과 macOS Developer ID 서명·공증이 없어 운영체제에서 경고를 표시하거나 실행을 제한할 수 있습니다.
 
 앱을 시작할 때와 이후 6시간마다 새 버전을 확인합니다. 사이드바 **업데이트**에서 직접 확인할 수도 있습니다. **나중에**를 선택하면 일반 종료 시 자동 설치되지 않습니다.
-
 
 ## 처음 사용하기
 
